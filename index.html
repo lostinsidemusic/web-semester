@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>나의 웹프로그래밍 한 학기 | lostinsidemusic</title>
   <meta name="description" content="HTML·CSS·JavaScript로 한 학기 동안 만든 결과물과 사용 기술을 정리한 페이지입니다.">
-  <link rel="canonical" href="https://lostinsidemusic.github.io/web-semester/">
+  <link rel="canonical" href="https://github.com/lostinsidemusic">
 
+  <!-- Open Graph (OG) 메타 태그 -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="나의 웹프로그래밍 한 학기 | lostinsidemusic">
   <meta property="og:description" content="HTML·CSS·JavaScript로 한 학기 동안 만든 결과물과 사용 기술을 정리한 페이지입니다.">
@@ -16,6 +17,7 @@
   <meta name="twitter:card" content="summary_large_image">
 
   <style>
+    /* 간단한 스타일링 */
     :root {
       --bg: #f5f7fb;
       --surface: #ffffff;
@@ -25,9 +27,7 @@
       --border: #dce3f0;
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
@@ -51,15 +51,8 @@
       margin-bottom: 24px;
     }
 
-    header.hero h1 {
-      margin: 0 0 8px;
-      font-size: 1.9rem;
-    }
-
-    header.hero p {
-      margin: 0 0 18px;
-      color: var(--muted);
-    }
+    header.hero h1 { margin: 0 0 8px; font-size: 1.9rem; }
+    header.hero p { margin: 0 0 18px; color: var(--muted); }
 
     .btn-link {
       display: inline-block;
@@ -70,10 +63,7 @@
       text-decoration: none;
       font-weight: 600;
     }
-
-    .btn-link:hover {
-      opacity: 0.92;
-    }
+    .btn-link:hover { opacity: 0.92; }
 
     figure.preview {
       margin: 0 0 24px;
@@ -82,61 +72,31 @@
       border-radius: 16px;
       overflow: hidden;
     }
-
     figure.preview img {
       display: block;
       width: 100%;
       height: 280px;
       object-fit: cover;
     }
-
     figure.preview figcaption {
       padding: 12px 18px;
       font-size: 0.9rem;
       color: var(--muted);
     }
 
-    main {
-      display: grid;
-      gap: 20px;
-    }
-
+    main { display: grid; gap: 20px; }
     section {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 24px 28px;
     }
+    section h2 { margin: 0 0 14px; font-size: 1.25rem; }
+    ul { margin: 0; padding-left: 20px; }
+    li { margin-bottom: 8px; }
 
-    section h2 {
-      margin: 0 0 14px;
-      font-size: 1.25rem;
-    }
-
-    ul {
-      margin: 0;
-      padding-left: 20px;
-    }
-
-    li {
-      margin-bottom: 8px;
-    }
-
-    li:last-child {
-      margin-bottom: 0;
-    }
-
-    footer {
-      margin-top: 28px;
-      text-align: center;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
-    footer a {
-      color: var(--accent);
-      text-decoration: none;
-    }
+    footer { margin-top: 28px; text-align: center; font-size: 0.9rem; color: var(--muted); }
+    footer a { color: var(--accent); text-decoration: none; }
   </style>
 </head>
 <body>
@@ -144,14 +104,15 @@
     <header class="hero">
       <h1>나의 웹프로그래밍 한 학기</h1>
       <p>HTML·CSS·JavaScript로 만든 것을 모았습니다.</p>
-      <a class="btn-link" href="https://lostinsidemusic.github.io/" target="_blank" rel="noopener">
+      <a class="btn-link" href="https://github.com/lostinsidemusic">
         내 결과물 보기
       </a>
     </header>
 
     <figure class="preview">
-      <img src="./images/showcase.png" alt="한 학기 동안 만든 웹 결과물 미리보기">
-      <figcaption>저장소 내 ./images/showcase.png 파일을 연결해 실제 결과물 스크린샷으로 교체할 수 있습니다.</figcaption>
+      <!-- og-image.png 파일을 저장소 루트에 함께 업로드해야 합니다. -->
+      <img src="./og-image.png" alt="한 학기 동안 만든 웹 결과물 미리보기">
+      <figcaption>저장소 내 ./og-image.png 파일을 연결했습니다. 공유 시 미리보기 이미지로 사용됩니다.</figcaption>
     </figure>
 
     <main>
@@ -178,7 +139,11 @@
 
     <footer>
       <p>
-        GitHub 저장소:
+        GitHub 프로필:
+        <a href="https://github.com/lostinsidemusic" target="_blank" rel="noopener">
+          github.com/lostinsidemusic
+        </a>
+        · 저장소:
         <a href="https://github.com/lostinsidemusic/web-semester" target="_blank" rel="noopener">
           github.com/lostinsidemusic/web-semester
         </a>
